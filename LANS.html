@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stephen Lance Bergado | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="LANS TO.css" />
+    
+</head>
+
+<body>
+
+    <!-- Pure-CSS Toggle State -->
+    <input type="checkbox" id="portfolioToggle" aria-hidden="true">
+
+    <!-- COVER PAGE SECTION -->
+    <section class="cover" id="coverPage">
+        <div class="cover-content">
+            <div class="circle-logo">SLB</div>
+            <h1>STEPHEN <span>LANCE</span></h1>
+            <p>
+                Welcome to my interactive portfolio. Explore my Computer Science journey, skills,
+                projects, side ideas, and personal interests.
+            </p>
+            <label for="portfolioToggle" class="btn-like enter-btn" id="enterPortfolioBtn" role="button" tabindex="0">
+                Explore Portfolio <i class="fa-solid fa-arrow-right"></i>
+            </label>
+        </div>
+    </section>
+
+    <!-- MAIN PORTFOLIO -->
+    <main id="portfolio">
+
+        <!-- STICKY TOPBAR NAVIGATION -->
+        <header class="topbar">
+            <div class="brand">
+                <i class="fa-solid fa-circle-nodes"></i> SLB PORTFOLIO
+            </div>
+            <nav class="nav-links">
+                <label for="portfolioToggle" class="btn-like nav-btn" id="backToCoverBtn" role="button" tabindex="0">
+                    <i class="fa-solid fa-house"></i> Cover
+                </label>
+                <a class="btn-like nav-btn active" href="#aboutSection">About</a>
+                <a class="btn-like nav-btn" href="#skillsSection">Skills</a>
+                <a class="btn-like nav-btn" href="#projectsSection">Projects</a>
+                <a class="btn-like nav-btn" href="#favoritesSection">Favorites</a>
+                <a class="btn-like nav-btn" href="#contactSection">Contact</a>
+            </nav>
+        </header>
+
+        <!-- PROFILE HEADER PANEL -->
+        <section class="panel profile" id="aboutSection">
+            <div class="profile-circle">SLB</div>
+            <div>
+                <span class="tag"><i class="fa-solid fa-graduation-cap"></i> COMPUTER SCIENCE STUDENT</span>
+                <h1>Stephen Lance Bergado</h1>
+                <p>
+                    Passionate 2nd-year Computer Science student interested in software development, web applications, and problem-solving through code.
+                </p>
+                <div class="quote-box">
+                    "Education is not just about getting good grades — it's about growing into someone who can make the world a little better than how you found it. To learn without doing good is like to travel and bring nothing back."
+                </div>
+            </div>
+        </section>
+
+        <!-- PERSONAL INFORMATION -->
+        <section class="panel">
+            <h2 class="section-title"><i class="fa-regular fa-user"></i> About Me</h2>
+            <div class="cards">
+                <article class="info-card">
+                    <div class="card-circle"><i class="fa-solid fa-id-card"></i></div>
+                    <h3>Personal Info</h3>
+                    <p>
+                        <strong>Age:</strong> 21 years old<br><br>
+                        <strong>Status:</strong> Second Year CS Student
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-circle"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3>Hobbies</h3>
+                    <p>
+                        Basketball, Volleyball, Billiards, watching movies, and listening to music.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-circle"><i class="fa-solid fa-utensils"></i></div>
+                    <h3>Favorite Foods</h3>
+                    <p>
+                        Adobo, Sinigang, Adobo sa Gata na Bibe, and Ginataang Laing.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills & Tech Stack -->
+        <section class="panel" id="skillsSection">
+            <h2 class="section-title"><i class="fa-solid fa-laptop-code"></i> Computer Science Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-circle-item">
+                    <div class="circular-progress" style="--percent: 88;">
+                        <span class="progress-value">88%</span>
+                    </div>
+                    <span class="skill-name">HTML / CSS</span>
+                </div>
+                <div class="skill-circle-item">
+                    <div class="circular-progress" style="--percent: 78;">
+                        <span class="progress-value">78%</span>
+                    </div>
+                    <span class="skill-name">JavaScript</span>
+                </div>
+                <div class="skill-circle-item">
+                    <div class="circular-progress" style="--percent: 82;">
+                        <span class="progress-value">82%</span>
+                    </div>
+                    <span class="skill-name">C++ Programming</span>
+                </div>
+                <div class="skill-circle-item">
+                    <div class="circular-progress" style="--percent: 75;">
+                        <span class="progress-value">75%</span>
+                    </div>
+                    <span class="skill-name">Python</span>
+                </div>
+                <div class="skill-circle-item">
+                    <div class="circular-progress" style="--percent: 70;">
+                        <span class="progress-value">70%</span>
+                    </div>
+                    <span class="skill-name">Data Structures</span>
+                </div>
+                <div class="skill-circle-item">
+                    <div class="circular-progress" style="--percent: 80;">
+                        <span class="progress-value">80%</span>
+                    </div>
+                    <span class="skill-name">UI/UX Design</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filterable Projects Showcase -->
+        <section class="panel" id="projectsSection">
+            <h2 class="section-title"><i class="fa-solid fa-cubes"></i> Featured Projects & Ideas</h2>
+
+            <div class="filter-tabs" id="filterTabs">
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="web">Web Dev</button>
+                <button type="button" class="filter-btn" data-filter="cs">CS Core</button>
+                <button type="button" class="filter-btn" data-filter="ideas">Side Ideas</button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <div class="project-card" data-category="web">
+                    <span class="project-badge">Web Dev</span>
+                    <div class="project-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Circular Personal Portfolio</h3>
+                    <p>An interactive circular-themed personal portfolio built with HTML, CSS, and Vanilla JS.</p>
+                    <div class="project-tags">
+                        <span class="mini-tag">HTML5</span>
+                        <span class="mini-tag">CSS3</span>
+                        <span class="mini-tag">JavaScript</span>
+                    </div>
+                    <button type="button" class="project-link"
+                        data-title="Circular Personal Portfolio"
+                        data-desc="This project showcases a circular dark-mode layout with micro-interactions, dynamic quote generators, filterable project tabs, and a guestbook."
+                        data-tags="HTML5,CSS3,JavaScript">
+                        View Details <i class="fa-solid fa-up-right-from-square"></i>
+                    </button>
+                </div>
+
+                <div class="project-card" data-category="cs">
+                    <span class="project-badge">CS Core</span>
+                    <div class="project-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <h3>Data Structure Visualizer</h3>
+                    <p>A C++ & web simulation tool visualizing algorithm operations for Linked Lists and Binary Trees.</p>
+                    <div class="project-tags">
+                        <span class="mini-tag">C++</span>
+                        <span class="mini-tag">Algorithms</span>
+                    </div>
+                    <button type="button" class="project-link"
+                        data-title="Data Structure Visualizer"
+                        data-desc="An interactive visualizer developed to assist Computer Science students in grasping data structure operations such as traversal, insertion, and tree balancing."
+                        data-tags="C++,Algorithms,Data Structures">
+                        View Details <i class="fa-solid fa-up-right-from-square"></i>
+                    </button>
+                </div>
+
+                <div class="project-card" data-category="ideas">
+                    <span class="project-badge">Side Idea</span>
+                    <div class="project-icon"><i class="fa-solid fa-basketball"></i></div>
+                    <h3>HoopStats Tracker Concept</h3>
+                    <p>A web idea designed to log local basketball game statistics, shooting percentages, and player metrics.</p>
+                    <div class="project-tags">
+                        <span class="mini-tag">UI Concept</span>
+                        <span class="mini-tag">Python</span>
+                    </div>
+                    <button type="button" class="project-link"
+                        data-title="HoopStats Tracker Concept"
+                        data-desc="Inspired by a love for basketball, this concept lets amateur players log game stats and track performance over time."
+                        data-tags="Python,UI Design,Data Visualization">
+                        View Details <i class="fa-solid fa-up-right-from-square"></i>
+                    </button>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <span class="project-badge">Web Dev</span>
+                    <div class="project-icon"><i class="fa-solid fa-film"></i></div>
+                    <h3>Movie Recommendation Desk</h3>
+                    <p>A lightweight movie directory filtering films by genre, ratings, and watchlists.</p>
+                    <div class="project-tags">
+                        <span class="mini-tag">HTML5</span>
+                        <span class="mini-tag">JavaScript</span>
+                    </div>
+                    <button type="button" class="project-link"
+                        data-title="Movie Recommendation Desk"
+                        data-desc="A clean film discovery interface for browsing favorite movies, filtering by mood or genre, and keeping a personal watchlist."
+                        data-tags="HTML5,CSS3,JavaScript">
+                        View Details <i class="fa-solid fa-up-right-from-square"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAVORITES & GOALS SECTION -->
+        <section class="panel" id="favoritesSection">
+            <h2 class="section-title"><i class="fa-solid fa-star"></i> Highlights & Goals</h2>
+            <div class="details">
+                <div class="detail-box">
+                    <h3><i class="fa-solid fa-compass"></i> CS Focus Areas</h3>
+                    <div class="list-item">
+                        <span class="number-circle">01</span>
+                        <span>Building responsive, interactive web applications</span>
+                    </div>
+                    <div class="list-item">
+                        <span class="number-circle">02</span>
+                        <span>Strengthening problem-solving with algorithms & data structures</span>
+                    </div>
+                    <div class="list-item">
+                        <span class="number-circle">03</span>
+                        <span>Turning everyday hobbies into practical software tools</span>
+                    </div>
+                </div>
+
+                <div class="detail-box">
+                    <h3><i class="fa-solid fa-heart"></i> Off-Screen Favorites</h3>
+                    <div class="list-item">
+                        <span class="number-circle">A</span>
+                        <span>Weekend games of basketball, volleyball, and billiards</span>
+                    </div>
+                    <div class="list-item">
+                        <span class="number-circle">B</span>
+                        <span>Comfort food classics like Adobo, Sinigang, and Ginataang Laing</span>
+                    </div>
+                    <div class="list-item">
+                        <span class="number-circle">C</span>
+                        <span>Good movies and playlists to unwind after coding</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Quote Generator -->
+        <section class="panel quote-generator" id="quoteSection">
+            <h2 class="section-title"><i class="fa-solid fa-quote-left"></i> Daily Spark</h2>
+            <div class="quote-display">
+                <p class="quote-text" id="quoteText">
+                    "First, solve the problem. Then, write the code."
+                </p>
+                <span class="quote-author" id="quoteAuthor">— John Johnson</span>
+            </div>
+            <button type="button" id="newQuoteBtn">
+                <i class="fa-solid fa-rotate"></i> New Quote
+            </button>
+        </section>
+
+        <!-- Interactive Guestbook / Contact Form -->
+        <section class="panel" id="contactSection">
+            <h2 class="section-title"><i class="fa-solid fa-paper-plane"></i> Contact & Guestbook</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="card-circle"><i class="fa-solid fa-envelope"></i></div>
+                    <h3>Get in Touch</h3>
+                    <p>Have a project idea, collaboration, or just want to say hello? Drop a note in the guestbook or reach out by email.</p>
+                    <a class="email-link" href="mailto:stephen.lance.bergado@example.com">
+                        <i class="fa-regular fa-envelope"></i> stephen.lance.bergado@example.com
+                    </a>
+                </div>
+
+                <div>
+                    <form class="guestbook-form" id="guestbookForm">
+                        <div class="form-group">
+                            <input type="text" id="guestName" placeholder="Your name" required maxlength="60">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="guestMessage" rows="3" placeholder="Leave a message..." required maxlength="300"></textarea>
+                        </div>
+                        <button type="submit">
+                            <i class="fa-solid fa-comment-dots"></i> Post to Guestbook
+                        </button>
+                    </form>
+
+                    <div class="guestbook-messages" id="guestbookList"></div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            &copy; <span id="year">2026</span> Stephen Lance Bergado. Built with HTML, CSS &amp; JavaScript.
+        </footer>
+    </main>
+
+    <!-- PROJECT DETAILS MODAL -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-content">
+            <button class="close-modal" type="button" id="closeModalBtn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 id="modalTitle">Project Title</h3>
+            <p id="modalDescription">Project description goes here.</p>
+            <div class="project-tags" id="modalTags"></div>
+        </div>
+    </div>
+
+    <script src="LANS DIN TO.js" defer></script>
